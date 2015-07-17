@@ -1,4 +1,4 @@
-# Port status and mappings
+## Port status and mappings
 * Common utils
  * `ThreadPool` is `Recycler`
 * Byte Buffers
@@ -16,5 +16,3 @@
  * `DotNetty.Codecs.Mqtt` contains port of MQTT codec with a few tweaks
 * SSL/TLS
  * `TlsHandler` uses `SslStream` (SChannel) to provide functionality similar to `SslHandler` in netty
-
-##
