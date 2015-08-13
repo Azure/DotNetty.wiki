@@ -3,6 +3,7 @@ DotNetty uses [FAKE](http://fsharp.github.io/FAKE/) to create builds, just like 
 ## How it works
 
 The key files to pay attention to are as follows:
+
 1. `build.cmd` and `build.sh` - this is how you launch FAKE on Windows and Linux repsectively. It runs some NuGet.exe commands to make sure that the test runners and build system binaries are available before the execution begins.
 2. `build.fsx` - this is the F# script that actually defines the build system.
 3. all of the individual `.nuspec` files for each project - FAKE scans for these to determine which assemblies will be deployed in a NuGet package and which ones won't.
