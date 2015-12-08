@@ -1,6 +1,6 @@
 ## By Components
 * Common utils
- * `ThreadPool` is `Recycler`
+ * `ThreadLocalPool` is `Recycler`
 * Byte Buffers
  * `IByteBuffer` is `ByteBuf`, AbstractByteBuffer is `AbstarctByteBuf`, etc.
  * `PooledByteBufferAllocator` and `PooledByteBuffer` is a simple buffer pool implementation using fixed size buffers kept on `ThreadPool`
