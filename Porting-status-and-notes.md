@@ -1,3 +1,8 @@
+## General Java Porting Comments
+* Lack of an access modifier in Java is the equivalent of internal in .Net.
+* If the class being ported doesn't have an access modifier then the class is internal, and all
+  functions/fields/properties/etc.. without an access modifier can be marked as public instead of internal.
+
 ## By Components
 * Common utils
  * `ThreadLocalPool` is `Recycler`
