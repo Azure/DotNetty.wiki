@@ -6,7 +6,8 @@
 ## By Components
 * Common utils
  * `ThreadLocalPool` is `Recycler`
- *  `TaskCompletionSource` is used in place of `ChannelPromise`.
+ * `Task` is used in place of `ChannelFuture`.
+ * `TaskCompletionSource` is used in place of `ChannelPromise`.
 * Byte Buffers
  * `IByteBuffer` is `ByteBuf`, AbstractByteBuffer is `AbstarctByteBuf`, etc.
  * `PooledByteBufferAllocator` and `PooledByteBuffer` is a simple buffer pool implementation using fixed size buffers kept on `ThreadPool`
